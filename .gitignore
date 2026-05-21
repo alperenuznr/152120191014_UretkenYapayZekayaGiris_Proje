@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Dataset files (too large for GitHub)
+data/datasets/
+
+# Trained model weights
+models/*.pt
+
+# Results (generated output)
+results/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
